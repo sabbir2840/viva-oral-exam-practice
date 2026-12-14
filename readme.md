@@ -3,7 +3,7 @@
 **VIVA** is a single-file, voice-first web application designed to help master's students practise for the individual oral exam in the DTU course **02492: Digital Learning Technology and Entrepreneurship**. 
 
 Built around authentic course materials and Kahoot review statements, VIVA simulates a real oral examination with timed questions, live AI-generated follow-ups connected to the student's own group report, and structured, non-graded rubric feedback.
-
+Live link: https://sabbir2840.github.io/viva-oral-exam-practice/
 ---
 
 ## ✨ Key Features
